@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <h1>Hi, I'm Eric, an IT Professional</a>☺</h1>
 
