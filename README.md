@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Hello, I'm Eric, an IT Support Professional In The Making
+Hello, I'm Eric, an IT Support Professional In The Making hh
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
