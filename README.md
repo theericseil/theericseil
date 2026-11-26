@@ -12,4 +12,4 @@
 
 <h2>🤳Connect with me:</h2>
 
-[linkedin]: <a href= "(https://www.linkedin.com/in/eric-seil-3570a6440/)"
+Linkedin: <a href= "(https://www.linkedin.com/in/eric-seil-3570a6440/)"
