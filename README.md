@@ -5,6 +5,7 @@
 <h2>👨‍💻 Information Technology Projects:</h2>
 
 - <b>osTicket (Help Desk Ticketing System)</b>
+ - [osTicket: Prequisites & Installation ](https://github.com/theericseil/)
   - [osTicket: Post-Installation Configuration](https://github.com/theericseil/post-install-config)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/theericseil/ticket-lifecycle)
 - <b>Microsoft Azure</b>
