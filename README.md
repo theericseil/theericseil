@@ -11,7 +11,7 @@ I am a new IT support professional willing solving problems and help others with
   - [osTicket: Post-Installation Configuration](https://github.com/theericseil/post-install-config)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/theericseil/ticket-lifecycle)
 - <b>Microsoft Azure</b>
-  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/theericseil/configure-ad)
+  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/theericseil/azure-network-protocols)
 
 <h2>🤳Connect with me:</h2>
 
