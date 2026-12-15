@@ -2,7 +2,7 @@
 
 <h1>Hi, I'm Eric, an IT Support Professional</h1>
 
-I'm a new IT support professional willing solving problems and help others with tech-related issues. I'm very outgoing, disciplined, and I'm a very patient person. As someone who going into IT, I have the right mindset solving problems for businesses, while demonstrating empathy and honesty. I'm focused on the end result- Businesses operating at the highest levels with various technological tools and services.
+I'm a new IT support professional willing solving problems and help others with tech-related issues. I'm very outgoing, disciplined, and I'm a very patient person. I have the right mindset solving problems for businesses, while demonstrating empathy and honesty. I'm focused on the end result- Businesses operating at the highest levels with various technological tools and services.
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
