@@ -12,7 +12,8 @@ I am a new IT support professional willing solving problems and help others with
   - [osTicket: Ticket Lifecycle Examples](https://github.com/theericseil/ticket-lifecycle)
 - <b>Microsoft Azure</b>
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/theericseil/azure-network-protocols-)
-  - [Enabling and Unlocking Accounts/Resetting Passwords]
+  - [Enabling and Unlocking Accounts/Resetting Passwords](https://github.com/theericseil/unlocking-accounts)
+    
 
 <h2>🤳Connect with me:</h2>
 
