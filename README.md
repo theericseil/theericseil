@@ -2,7 +2,7 @@
 
 <h1>Hi, I'm Eric, an IT Support Professional</h1>
 
-I'm a new IT support professional willing solving problems and help others with tech-related issues. I'm very outgoing, disciplined, and I'm a very patient person. I have the right mindset solving problems for businesses, while demonstrating empathy and honesty. I'm focused on the end result- Businesses operating at the highest levels with various technological tools and services.
+IT Support Professional with a record of resolving complex transaction issues for a multi-billion dollar annual revenue lockbox operation, while supporting frontline staff members. Skilled in communication, hardware troubleshooting, ticketing systems, leadership, etc. Currently seeking a help desk or IT support technician role.
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
@@ -13,8 +13,4 @@ I'm a new IT support professional willing solving problems and help others with 
 - <b>Microsoft Azure</b>
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/theericseil/azure-network-protocols-)
   - [Enabling and Unlocking Accounts/Resetting Passwords](https://github.com/theericseil/unlocking-accounts)
-    
-
-<h2>🤳Connect with me:</h2>
-
-Linkedin: <a href= "(https://www.linkedin.com/in/eric-seil-3570a6440/)"
+ 
