@@ -13,5 +13,4 @@ IT Support Professional with a record of resolving complex transaction issues fo
 - <b>Microsoft Azure</b>
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/theericseil/azure-network-protocols-)
   - [Enabling and Unlocking Accounts/Resetting Passwords](https://github.com/theericseil/unlocking-accounts)
- 
-<h2>End Of Lab </h2>
+
